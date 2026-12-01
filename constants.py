@@ -5,4 +5,4 @@
 
 
 INPT_MSG = "Enter temperature in celcius: "
-OUT_MSG = "{0} in Fahrenheit = {1}"
+OUT_MSG = "{0} in Fahrenheit = {1:.2f}"
